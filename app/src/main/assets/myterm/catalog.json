@@ -1,0 +1,3338 @@
+[
+{
+"n": "sherlock",
+"c": "OSINT",
+"h": "pip",
+"p": "sherlock-project",
+"x": "sherlock",
+"d": "Find a username on 400+ social networks"
+},
+{
+"n": "maigret",
+"c": "OSINT",
+"h": "pip",
+"p": "maigret",
+"x": "maigret",
+"d": "Profile a person by username on 3000+ sites"
+},
+{
+"n": "holehe",
+"c": "OSINT",
+"h": "pip",
+"p": "holehe",
+"x": "holehe",
+"d": "Which sites an email is registered on"
+},
+{
+"n": "socialscan",
+"c": "OSINT",
+"h": "pip",
+"p": "socialscan",
+"x": "socialscan",
+"d": "Username / email availability on big platforms"
+},
+{
+"n": "ignorant",
+"c": "OSINT",
+"h": "pip",
+"p": "ignorant",
+"x": "ignorant",
+"d": "Which apps a phone number is used on"
+},
+{
+"n": "h8mail",
+"c": "OSINT",
+"h": "pip",
+"p": "h8mail",
+"x": "h8mail",
+"d": "Email breach hunting (works without keys, more with)"
+},
+{
+"n": "snscrape",
+"c": "OSINT",
+"h": "pip",
+"p": "snscrape",
+"x": "snscrape",
+"d": "Scrape public social network posts"
+},
+{
+"n": "instaloader",
+"c": "OSINT",
+"h": "pip",
+"p": "instaloader",
+"x": "instaloader",
+"d": "Download public Instagram profiles / posts"
+},
+{
+"n": "waybackpy",
+"c": "OSINT",
+"h": "pip",
+"p": "waybackpy",
+"x": "waybackpy",
+"d": "Wayback Machine archive from the terminal"
+},
+{
+"n": "waymore",
+"c": "OSINT",
+"h": "pip",
+"p": "waymore",
+"x": "waymore",
+"d": "Collect every archived URL of a domain"
+},
+{
+"n": "uro",
+"c": "OSINT",
+"h": "pip",
+"p": "uro",
+"x": "uro",
+"d": "Clean & de-duplicate URL lists"
+},
+{
+"n": "dnstwist",
+"c": "OSINT",
+"h": "pip",
+"p": "dnstwist",
+"x": "dnstwist",
+"d": "Find look-alike / phishing domains of a brand"
+},
+{
+"n": "dnsrecon",
+"c": "OSINT",
+"h": "pip",
+"p": "dnsrecon",
+"x": "dnsrecon",
+"d": "DNS enumeration & records"
+},
+{
+"n": "fierce",
+"c": "OSINT",
+"h": "pip",
+"p": "fierce",
+"x": "fierce",
+"d": "DNS reconnaissance for a domain"
+},
+{
+"n": "wafw00f",
+"c": "OSINT",
+"h": "pip",
+"p": "wafw00f",
+"x": "wafw00f",
+"d": "Identify the web firewall in front of a site"
+},
+{
+"n": "shodan",
+"c": "OSINT",
+"h": "pip",
+"p": "shodan",
+"x": "shodan",
+"d": "Shodan search engine CLI (free API key)"
+},
+{
+"n": "xeuledoc",
+"c": "OSINT",
+"h": "pip",
+"p": "xeuledoc",
+"x": "xeuledoc",
+"d": "Info about a public Google Docs document"
+},
+{
+"n": "masto",
+"c": "OSINT",
+"h": "pip",
+"p": "masto",
+"x": "masto",
+"d": "Mastodon account OSINT"
+},
+{
+"n": "trufflehog",
+"c": "OSINT",
+"h": "pip",
+"p": "trufflehog",
+"x": "trufflehog",
+"d": "Find leaked secrets in git history"
+},
+{
+"n": "mat2",
+"c": "OSINT",
+"h": "pip",
+"p": "mat2",
+"x": "mat2",
+"d": "Remove metadata from files (privacy)"
+},
+{
+"n": "blackbird",
+"c": "OSINT",
+"h": "git",
+"p": "https://github.com/p1ngul1n0/blackbird",
+"x": "python blackbird.py",
+"d": "Fast username search on 600+ sites"
+},
+{
+"n": "theHarvester",
+"c": "OSINT",
+"h": "git",
+"p": "https://github.com/laramies/theHarvester",
+"x": "python theHarvester.py",
+"d": "Emails, names, subdomains from public sources"
+},
+{
+"n": "photon",
+"c": "OSINT",
+"h": "git",
+"p": "https://github.com/s0md3v/Photon",
+"x": "python photon.py",
+"d": "Fast crawler: URLs, emails, files, keys"
+},
+{
+"n": "sublist3r",
+"c": "OSINT",
+"h": "git",
+"p": "https://github.com/aboul3la/Sublist3r",
+"x": "python sublist3r.py",
+"d": "Passive subdomain enumeration"
+},
+{
+"n": "recon-ng",
+"c": "OSINT",
+"h": "git",
+"p": "https://github.com/lanmaster53/recon-ng",
+"x": "python recon-ng",
+"d": "Full OSINT reconnaissance framework"
+},
+{
+"n": "spiderfoot",
+"c": "OSINT",
+"h": "git",
+"p": "https://github.com/smicallef/spiderfoot",
+"x": "python sf.py",
+"d": "Automated OSINT with 200+ modules"
+},
+{
+"n": "nexfil",
+"c": "OSINT",
+"h": "git",
+"p": "https://github.com/thewhiteh4t/nexfil",
+"x": "python nexfil.py",
+"d": "Username finder (350+ sites)"
+},
+{
+"n": "metagoofil",
+"c": "OSINT",
+"h": "git",
+"p": "https://github.com/opsdisk/metagoofil",
+"x": "python metagoofil.py",
+"d": "Find public documents of a domain"
+},
+{
+"n": "whatweb",
+"c": "OSINT",
+"h": "git",
+"p": "https://github.com/urbanadventurer/WhatWeb",
+"x": "ruby whatweb",
+"d": "Identify website technologies"
+},
+{
+"n": "exiftool",
+"c": "OSINT",
+"h": "pkg",
+"p": "exiftool",
+"x": "exiftool",
+"d": "Read / edit metadata of any file"
+},
+{
+"n": "exiv2",
+"c": "OSINT",
+"h": "pkg",
+"p": "exiv2",
+"x": "exiv2",
+"d": "Photo metadata (EXIF / GPS) tool"
+},
+{
+"n": "tesseract",
+"c": "OSINT",
+"h": "pkg",
+"p": "tesseract",
+"x": "tesseract",
+"d": "OCR: read text from images"
+},
+{
+"n": "zbar",
+"c": "OSINT",
+"h": "pkg",
+"p": "zbar",
+"x": "zbarimg",
+"d": "Read QR / barcodes from pictures"
+},
+{
+"n": "whois",
+"c": "OSINT",
+"h": "pkg",
+"p": "whois",
+"x": "whois",
+"d": "WHOIS domain lookups"
+},
+{
+"n": "dnsutils",
+"c": "OSINT",
+"h": "pkg",
+"p": "dnsutils",
+"x": "dig",
+"d": "dig / nslookup / host"
+},
+{
+"n": "gitleaks",
+"c": "OSINT",
+"h": "pkg",
+"p": "gitleaks",
+"x": "gitleaks",
+"d": "Scan repos for leaked passwords / keys"
+},
+{
+"n": "pywhat",
+"c": "OSINT",
+"h": "pip",
+"p": "pywhat",
+"x": "pywhat",
+"d": "Identify emails, IPs, hashes, wallets… in any text"
+},
+{
+"n": "socid-extractor",
+"c": "OSINT",
+"h": "pip",
+"p": "socid-extractor",
+"x": "socid_extractor",
+"d": "Extract account IDs from profile pages"
+},
+{
+"n": "onionsearch",
+"c": "OSINT",
+"h": "pip",
+"p": "onionsearch",
+"x": "onionsearch",
+"d": "Search .onion search engines"
+},
+{
+"n": "checkdmarc",
+"c": "OSINT",
+"h": "pip",
+"p": "checkdmarc",
+"x": "checkdmarc",
+"d": "Check a domain's SPF / DMARC email security"
+},
+{
+"n": "urlextract",
+"c": "OSINT",
+"h": "pip",
+"p": "urlextract",
+"x": "urlextract",
+"d": "Extract all URLs from text / files"
+},
+{
+"n": "infoga",
+"c": "OSINT",
+"h": "git",
+"p": "https://github.com/m4ll0k/Infoga",
+"x": "python infoga.py",
+"d": "Email information gathering"
+},
+{
+"n": "finalrecon",
+"c": "OSINT",
+"h": "git",
+"p": "https://github.com/thewhiteh4t/FinalRecon",
+"x": "python finalrecon.py",
+"d": "All-in-one web recon (headers, SSL, whois, DNS)"
+},
+{
+"n": "testssl",
+"c": "OSINT",
+"h": "git",
+"p": "https://github.com/drwetter/testssl.sh",
+"x": "bash testssl.sh",
+"d": "Audit a server's TLS / SSL setup"
+},
+{
+"n": "nmap",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "nmap",
+"x": "nmap",
+"d": "Network scanner (scan networks you own)"
+},
+{
+"n": "netcat",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "netcat-openbsd",
+"x": "nc",
+"d": "TCP/UDP swiss-army knife"
+},
+{
+"n": "socat",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "socat",
+"x": "socat",
+"d": "Advanced relay / tunnel"
+},
+{
+"n": "traceroute",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "traceroute",
+"x": "traceroute",
+"d": "Trace the network path to a host"
+},
+{
+"n": "mtr",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "mtr",
+"x": "mtr",
+"d": "Live ping + traceroute"
+},
+{
+"n": "iperf3",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "iperf3",
+"x": "iperf3",
+"d": "Measure network bandwidth"
+},
+{
+"n": "iproute2",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "iproute2",
+"x": "ip",
+"d": "The ip command"
+},
+{
+"n": "net-tools",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "net-tools",
+"x": "ifconfig",
+"d": "ifconfig, netstat, route"
+},
+{
+"n": "inetutils",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "inetutils",
+"x": "telnet",
+"d": "telnet, ftp, hostname, ping"
+},
+{
+"n": "ipcalc",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "ipcalc",
+"x": "ipcalc",
+"d": "IP / subnet calculator"
+},
+{
+"n": "curl",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "curl",
+"x": "curl",
+"d": "Transfer data with URLs"
+},
+{
+"n": "wget",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "wget",
+"x": "wget",
+"d": "Download files"
+},
+{
+"n": "xh",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "xh",
+"x": "xh",
+"d": "Fast friendly HTTP client"
+},
+{
+"n": "httpie",
+"c": "WIFI AND NETWORK",
+"h": "pip",
+"p": "httpie",
+"x": "http",
+"d": "Human-friendly HTTP client"
+},
+{
+"n": "websocat",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "websocat",
+"x": "websocat",
+"d": "WebSocket client / server"
+},
+{
+"n": "openssh",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "openssh",
+"x": "ssh",
+"d": "SSH client + server"
+},
+{
+"n": "sshpass",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "sshpass",
+"x": "sshpass",
+"d": "Non-interactive ssh password"
+},
+{
+"n": "autossh",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "autossh",
+"x": "autossh",
+"d": "Keep SSH tunnels alive"
+},
+{
+"n": "mosh",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "mosh",
+"x": "mosh",
+"d": "Mobile shell (survives network changes)"
+},
+{
+"n": "dropbear",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "dropbear",
+"x": "dropbear",
+"d": "Lightweight SSH server"
+},
+{
+"n": "tmate",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "tmate",
+"x": "tmate",
+"d": "Share your terminal instantly"
+},
+{
+"n": "ttyd",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "ttyd",
+"x": "ttyd",
+"d": "Share the terminal in a web browser"
+},
+{
+"n": "rsync",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "rsync",
+"x": "rsync",
+"d": "Sync files over the network"
+},
+{
+"n": "rclone",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "rclone",
+"x": "rclone",
+"d": "Google Drive / Dropbox / S3 / OneDrive sync"
+},
+{
+"n": "lftp",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "lftp",
+"x": "lftp",
+"d": "FTP / SFTP client"
+},
+{
+"n": "croc",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "croc",
+"x": "croc",
+"d": "Send files between devices easily"
+},
+{
+"n": "magic-wormhole",
+"c": "WIFI AND NETWORK",
+"h": "pip",
+"p": "magic-wormhole",
+"x": "wormhole",
+"d": "Send files with a short code"
+},
+{
+"n": "syncthing",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "syncthing",
+"x": "syncthing",
+"d": "Continuous file sync between devices"
+},
+{
+"n": "miniserve",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "miniserve",
+"x": "miniserve",
+"d": "Share a folder over HTTP"
+},
+{
+"n": "darkhttpd",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "darkhttpd",
+"x": "darkhttpd",
+"d": "Tiny static web server"
+},
+{
+"n": "pyftpdlib",
+"c": "WIFI AND NETWORK",
+"h": "pip",
+"p": "pyftpdlib",
+"x": "python -m pyftpdlib",
+"d": "Instant FTP server for a folder"
+},
+{
+"n": "nginx",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "nginx",
+"x": "nginx",
+"d": "Web server"
+},
+{
+"n": "apache2",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "apache2",
+"x": "httpd",
+"d": "Web server"
+},
+{
+"n": "lighttpd",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "lighttpd",
+"x": "lighttpd",
+"d": "Lightweight web server"
+},
+{
+"n": "caddy",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "caddy",
+"x": "caddy",
+"d": "Modern web server with auto HTTPS"
+},
+{
+"n": "mosquitto",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "mosquitto",
+"x": "mosquitto",
+"d": "MQTT broker for IoT"
+},
+{
+"n": "tor",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "tor",
+"x": "tor",
+"d": "Tor anonymity network"
+},
+{
+"n": "torsocks",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "torsocks",
+"x": "torsocks",
+"d": "Run any command through Tor"
+},
+{
+"n": "proxychains-ng",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "proxychains-ng",
+"x": "proxychains4",
+"d": "Run apps through a proxy chain"
+},
+{
+"n": "privoxy",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "privoxy",
+"x": "privoxy",
+"d": "Privacy HTTP proxy"
+},
+{
+"n": "i2pd",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "i2pd",
+"x": "i2pd",
+"d": "I2P anonymous network router"
+},
+{
+"n": "cloudflared",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "cloudflared",
+"x": "cloudflared",
+"d": "Cloudflare tunnel (share local servers)"
+},
+{
+"n": "wireguard-tools",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "wireguard-tools",
+"x": "wg",
+"d": "WireGuard VPN tools"
+},
+{
+"n": "openvpn",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "openvpn",
+"x": "openvpn",
+"d": "OpenVPN client"
+},
+{
+"n": "dnsmasq",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "dnsmasq",
+"x": "dnsmasq",
+"d": "Small DNS / DHCP server"
+},
+{
+"n": "speedtest-cli",
+"c": "WIFI AND NETWORK",
+"h": "pip",
+"p": "speedtest-cli",
+"x": "speedtest-cli",
+"d": "Internet speed test"
+},
+{
+"n": "scapy",
+"c": "WIFI AND NETWORK",
+"h": "pip",
+"p": "scapy",
+"x": "scapy",
+"d": "Packet crafting & network analysis"
+},
+{
+"n": "openssl",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "openssl-tool",
+"x": "openssl",
+"d": "TLS / certificates / crypto toolkit"
+},
+{
+"n": "lynx",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "lynx",
+"x": "lynx",
+"d": "Text web browser"
+},
+{
+"n": "w3m",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "w3m",
+"x": "w3m",
+"d": "Text web browser"
+},
+{
+"n": "links",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "links",
+"x": "links",
+"d": "Text web browser"
+},
+{
+"n": "tcpdump",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "tcpdump",
+"x": "tcpdump",
+"d": "Packet capture (needs root)"
+},
+{
+"n": "tsu",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "tsu",
+"x": "tsu",
+"d": "Run Termux commands as root"
+},
+{
+"n": "shadowsocks-libev",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "shadowsocks-libev",
+"x": "ss-local",
+"d": "Shadowsocks proxy client"
+},
+{
+"n": "dnscrypt-proxy",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "dnscrypt-proxy",
+"x": "dnscrypt-proxy",
+"d": "Encrypted DNS (DoH / DNSCrypt)"
+},
+{
+"n": "stunnel",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "stunnel",
+"x": "stunnel",
+"d": "Wrap any connection in TLS"
+},
+{
+"n": "squid",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "squid",
+"x": "squid",
+"d": "Caching web proxy"
+},
+{
+"n": "haproxy",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "haproxy",
+"x": "haproxy",
+"d": "Load balancer / reverse proxy"
+},
+{
+"n": "unbound",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "unbound",
+"x": "unbound",
+"d": "Validating DNS resolver"
+},
+{
+"n": "nghttp2",
+"c": "WIFI AND NETWORK",
+"h": "pkg",
+"p": "nghttp2",
+"x": "nghttp",
+"d": "HTTP/2 client & tools"
+},
+{
+"n": "ping3",
+"c": "WIFI AND NETWORK",
+"h": "pip",
+"p": "ping3",
+"x": "ping3",
+"d": "Simple ping tool"
+},
+{
+"n": "yt-dlp",
+"c": "TOOL DOWNLOAD",
+"h": "pip",
+"p": "yt-dlp",
+"x": "yt-dlp",
+"d": "Video / audio from 1000+ sites"
+},
+{
+"n": "youtube-dl",
+"c": "TOOL DOWNLOAD",
+"h": "pip",
+"p": "youtube-dl",
+"x": "youtube-dl",
+"d": "Classic video downloader"
+},
+{
+"n": "gallery-dl",
+"c": "TOOL DOWNLOAD",
+"h": "pip",
+"p": "gallery-dl",
+"x": "gallery-dl",
+"d": "Image galleries (Insta, X, Reddit, Pixiv…)"
+},
+{
+"n": "spotdl",
+"c": "TOOL DOWNLOAD",
+"h": "pip",
+"p": "spotdl",
+"x": "spotdl",
+"d": "Spotify playlists as MP3"
+},
+{
+"n": "you-get",
+"c": "TOOL DOWNLOAD",
+"h": "pip",
+"p": "you-get",
+"x": "you-get",
+"d": "Video downloader"
+},
+{
+"n": "streamlink",
+"c": "TOOL DOWNLOAD",
+"h": "pip",
+"p": "streamlink",
+"x": "streamlink",
+"d": "Watch / record live streams"
+},
+{
+"n": "scdl",
+"c": "TOOL DOWNLOAD",
+"h": "pip",
+"p": "scdl",
+"x": "scdl",
+"d": "SoundCloud downloader"
+},
+{
+"n": "ffmpeg-normalize",
+"c": "TOOL DOWNLOAD",
+"h": "pip",
+"p": "ffmpeg-normalize",
+"x": "ffmpeg-normalize",
+"d": "Normalize audio loudness"
+},
+{
+"n": "edge-tts",
+"c": "TOOL DOWNLOAD",
+"h": "pip",
+"p": "edge-tts",
+"x": "edge-tts",
+"d": "Natural text-to-speech (many voices)"
+},
+{
+"n": "gTTS",
+"c": "TOOL DOWNLOAD",
+"h": "pip",
+"p": "gTTS",
+"x": "gtts-cli",
+"d": "Google text-to-speech"
+},
+{
+"n": "img2pdf",
+"c": "TOOL DOWNLOAD",
+"h": "pip",
+"p": "img2pdf",
+"x": "img2pdf",
+"d": "Images → PDF (lossless)"
+},
+{
+"n": "aria2",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "aria2",
+"x": "aria2c",
+"d": "Multi-connection / torrent downloader"
+},
+{
+"n": "axel",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "axel",
+"x": "axel",
+"d": "Download accelerator"
+},
+{
+"n": "transmission",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "transmission",
+"x": "transmission-cli",
+"d": "BitTorrent client"
+},
+{
+"n": "rtorrent",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "rtorrent",
+"x": "rtorrent",
+"d": "Terminal BitTorrent client"
+},
+{
+"n": "ffmpeg",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "ffmpeg",
+"x": "ffmpeg",
+"d": "Convert any video / audio"
+},
+{
+"n": "imagemagick",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "imagemagick",
+"x": "magick",
+"d": "Edit / convert images"
+},
+{
+"n": "graphicsmagick",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "graphicsmagick",
+"x": "gm",
+"d": "Fast image processing"
+},
+{
+"n": "mpv",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "mpv",
+"x": "mpv",
+"d": "Media player"
+},
+{
+"n": "mpg123",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "mpg123",
+"x": "mpg123",
+"d": "MP3 player"
+},
+{
+"n": "cmus",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "cmus",
+"x": "cmus",
+"d": "Terminal music player"
+},
+{
+"n": "sox",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "sox",
+"x": "sox",
+"d": "Audio processing"
+},
+{
+"n": "lame",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "lame",
+"x": "lame",
+"d": "MP3 encoder"
+},
+{
+"n": "flac",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "flac",
+"x": "flac",
+"d": "FLAC lossless audio"
+},
+{
+"n": "opus-tools",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "opus-tools",
+"x": "opusenc",
+"d": "Opus audio encoder"
+},
+{
+"n": "mediainfo",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "mediainfo",
+"x": "mediainfo",
+"d": "Details of any media file"
+},
+{
+"n": "gifsicle",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "gifsicle",
+"x": "gifsicle",
+"d": "Create / optimize GIFs"
+},
+{
+"n": "optipng",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "optipng",
+"x": "optipng",
+"d": "Shrink PNG files"
+},
+{
+"n": "pngquant",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "pngquant",
+"x": "pngquant",
+"d": "Lossy PNG compression"
+},
+{
+"n": "jpegoptim",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "jpegoptim",
+"x": "jpegoptim",
+"d": "Shrink JPEG files"
+},
+{
+"n": "libwebp",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "libwebp",
+"x": "cwebp",
+"d": "Convert images to WebP"
+},
+{
+"n": "poppler",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "poppler",
+"x": "pdftotext",
+"d": "PDF tools: text, images, info"
+},
+{
+"n": "qpdf",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "qpdf",
+"x": "qpdf",
+"d": "Merge / split / repair PDF"
+},
+{
+"n": "ghostscript",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "ghostscript",
+"x": "gs",
+"d": "PDF / PostScript (compress PDFs)"
+},
+{
+"n": "pandoc",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "pandoc",
+"x": "pandoc",
+"d": "Convert documents (md, docx, html, pdf…)"
+},
+{
+"n": "libqrencode",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "libqrencode",
+"x": "qrencode",
+"d": "Make QR codes"
+},
+{
+"n": "termux-api",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "termux-api",
+"x": "termux-battery-status",
+"d": "Phone features (needs Termux:API app)"
+},
+{
+"n": "bandcamp-dl",
+"c": "TOOL DOWNLOAD",
+"h": "pip",
+"p": "bandcamp-downloader",
+"x": "bandcamp-dl",
+"d": "Bandcamp album downloader"
+},
+{
+"n": "gdown",
+"c": "TOOL DOWNLOAD",
+"h": "pip",
+"p": "gdown",
+"x": "gdown",
+"d": "Download files from Google Drive"
+},
+{
+"n": "internetarchive",
+"c": "TOOL DOWNLOAD",
+"h": "pip",
+"p": "internetarchive",
+"x": "ia",
+"d": "Search & download from archive.org"
+},
+{
+"n": "subliminal",
+"c": "TOOL DOWNLOAD",
+"h": "pip",
+"p": "subliminal",
+"x": "subliminal",
+"d": "Download subtitles for videos"
+},
+{
+"n": "ffsubsync",
+"c": "TOOL DOWNLOAD",
+"h": "pip",
+"p": "ffsubsync",
+"x": "ffsubsync",
+"d": "Auto-sync subtitles to a video"
+},
+{
+"n": "vorbis-tools",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "vorbis-tools",
+"x": "oggenc",
+"d": "OGG audio encoder"
+},
+{
+"n": "mkvtoolnix",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "mkvtoolnix",
+"x": "mkvmerge",
+"d": "Create / edit MKV videos"
+},
+{
+"n": "libheif",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "libheif",
+"x": "heif-convert",
+"d": "Convert iPhone HEIC photos"
+},
+{
+"n": "potrace",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "potrace",
+"x": "potrace",
+"d": "Bitmap → vector (SVG)"
+},
+{
+"n": "chafa",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "chafa",
+"x": "chafa",
+"d": "Show images in the terminal"
+},
+{
+"n": "catimg",
+"c": "TOOL DOWNLOAD",
+"h": "pkg",
+"p": "catimg",
+"x": "catimg",
+"d": "Show images in the terminal"
+},
+{
+"n": "nano",
+"c": "OTHER",
+"h": "pkg",
+"p": "nano",
+"x": "nano",
+"d": "Easy text editor"
+},
+{
+"n": "vim",
+"c": "OTHER",
+"h": "pkg",
+"p": "vim",
+"x": "vim",
+"d": "Vim editor"
+},
+{
+"n": "neovim",
+"c": "OTHER",
+"h": "pkg",
+"p": "neovim",
+"x": "nvim",
+"d": "Neovim editor"
+},
+{
+"n": "micro",
+"c": "OTHER",
+"h": "pkg",
+"p": "micro",
+"x": "micro",
+"d": "Modern terminal editor"
+},
+{
+"n": "helix",
+"c": "OTHER",
+"h": "pkg",
+"p": "helix",
+"x": "hx",
+"d": "Modal editor with built-in LSP"
+},
+{
+"n": "emacs",
+"c": "OTHER",
+"h": "pkg",
+"p": "emacs",
+"x": "emacs",
+"d": "Emacs editor"
+},
+{
+"n": "ranger",
+"c": "OTHER",
+"h": "pkg",
+"p": "ranger",
+"x": "ranger",
+"d": "File manager"
+},
+{
+"n": "nnn",
+"c": "OTHER",
+"h": "pkg",
+"p": "nnn",
+"x": "nnn",
+"d": "Fast file manager"
+},
+{
+"n": "lf",
+"c": "OTHER",
+"h": "pkg",
+"p": "lf",
+"x": "lf",
+"d": "Terminal file manager"
+},
+{
+"n": "vifm",
+"c": "OTHER",
+"h": "pkg",
+"p": "vifm",
+"x": "vifm",
+"d": "Vim-like file manager"
+},
+{
+"n": "mc",
+"c": "OTHER",
+"h": "pkg",
+"p": "mc",
+"x": "mc",
+"d": "Midnight Commander"
+},
+{
+"n": "broot",
+"c": "OTHER",
+"h": "pkg",
+"p": "broot",
+"x": "broot",
+"d": "Navigate big folder trees"
+},
+{
+"n": "fzf",
+"c": "OTHER",
+"h": "pkg",
+"p": "fzf",
+"x": "fzf",
+"d": "Fuzzy finder"
+},
+{
+"n": "ripgrep",
+"c": "OTHER",
+"h": "pkg",
+"p": "ripgrep",
+"x": "rg",
+"d": "Super fast text search"
+},
+{
+"n": "fd",
+"c": "OTHER",
+"h": "pkg",
+"p": "fd",
+"x": "fd",
+"d": "Fast file finder"
+},
+{
+"n": "bat",
+"c": "OTHER",
+"h": "pkg",
+"p": "bat",
+"x": "bat",
+"d": "cat with colors & line numbers"
+},
+{
+"n": "eza",
+"c": "OTHER",
+"h": "pkg",
+"p": "eza",
+"x": "eza",
+"d": "Modern ls"
+},
+{
+"n": "tree",
+"c": "OTHER",
+"h": "pkg",
+"p": "tree",
+"x": "tree",
+"d": "Folder tree"
+},
+{
+"n": "ncdu",
+"c": "OTHER",
+"h": "pkg",
+"p": "ncdu",
+"x": "ncdu",
+"d": "What is filling my storage?"
+},
+{
+"n": "dust",
+"c": "OTHER",
+"h": "pkg",
+"p": "dust",
+"x": "dust",
+"d": "Disk usage, visual"
+},
+{
+"n": "duf",
+"c": "OTHER",
+"h": "pkg",
+"p": "duf",
+"x": "duf",
+"d": "Disk free, pretty"
+},
+{
+"n": "jq",
+"c": "OTHER",
+"h": "pkg",
+"p": "jq",
+"x": "jq",
+"d": "JSON processor"
+},
+{
+"n": "yq",
+"c": "OTHER",
+"h": "pkg",
+"p": "yq",
+"x": "yq",
+"d": "YAML / XML processor"
+},
+{
+"n": "miller",
+"c": "OTHER",
+"h": "pkg",
+"p": "miller",
+"x": "mlr",
+"d": "CSV / JSON data processing"
+},
+{
+"n": "csvkit",
+"c": "OTHER",
+"h": "pip",
+"p": "csvkit",
+"x": "csvlook",
+"d": "Work with CSV files"
+},
+{
+"n": "visidata",
+"c": "OTHER",
+"h": "pip",
+"p": "visidata",
+"x": "vd",
+"d": "Spreadsheet in the terminal"
+},
+{
+"n": "sc-im",
+"c": "OTHER",
+"h": "pkg",
+"p": "sc-im",
+"x": "sc-im",
+"d": "Terminal spreadsheet"
+},
+{
+"n": "glow",
+"c": "OTHER",
+"h": "pkg",
+"p": "glow",
+"x": "glow",
+"d": "Read Markdown beautifully"
+},
+{
+"n": "zip",
+"c": "OTHER",
+"h": "pkg",
+"p": "zip",
+"x": "zip",
+"d": "Create zip files"
+},
+{
+"n": "unzip",
+"c": "OTHER",
+"h": "pkg",
+"p": "unzip",
+"x": "unzip",
+"d": "Extract zip files"
+},
+{
+"n": "p7zip",
+"c": "OTHER",
+"h": "pkg",
+"p": "p7zip",
+"x": "7z",
+"d": "7-Zip archives"
+},
+{
+"n": "unrar",
+"c": "OTHER",
+"h": "pkg",
+"p": "unrar",
+"x": "unrar",
+"d": "Extract RAR files"
+},
+{
+"n": "zstd",
+"c": "OTHER",
+"h": "pkg",
+"p": "zstd",
+"x": "zstd",
+"d": "Fast compression"
+},
+{
+"n": "xz-utils",
+"c": "OTHER",
+"h": "pkg",
+"p": "xz-utils",
+"x": "xz",
+"d": "XZ compression"
+},
+{
+"n": "lz4",
+"c": "OTHER",
+"h": "pkg",
+"p": "lz4",
+"x": "lz4",
+"d": "Very fast compression"
+},
+{
+"n": "pigz",
+"c": "OTHER",
+"h": "pkg",
+"p": "pigz",
+"x": "pigz",
+"d": "Parallel gzip"
+},
+{
+"n": "file",
+"c": "OTHER",
+"h": "pkg",
+"p": "file",
+"x": "file",
+"d": "Detect file type"
+},
+{
+"n": "hexedit",
+"c": "OTHER",
+"h": "pkg",
+"p": "hexedit",
+"x": "hexedit",
+"d": "Hex editor"
+},
+{
+"n": "dos2unix",
+"c": "OTHER",
+"h": "pkg",
+"p": "dos2unix",
+"x": "dos2unix",
+"d": "Fix Windows line endings"
+},
+{
+"n": "restic",
+"c": "OTHER",
+"h": "pkg",
+"p": "restic",
+"x": "restic",
+"d": "Encrypted backups"
+},
+{
+"n": "age",
+"c": "OTHER",
+"h": "pkg",
+"p": "age",
+"x": "age",
+"d": "Simple file encryption"
+},
+{
+"n": "gnupg",
+"c": "OTHER",
+"h": "pkg",
+"p": "gnupg",
+"x": "gpg",
+"d": "Encrypt & sign files"
+},
+{
+"n": "pass",
+"c": "OTHER",
+"h": "pkg",
+"p": "pass",
+"x": "pass",
+"d": "Password manager"
+},
+{
+"n": "hashdeep",
+"c": "OTHER",
+"h": "pkg",
+"p": "hashdeep",
+"x": "hashdeep",
+"d": "Hash & verify many files"
+},
+{
+"n": "sqlite",
+"c": "OTHER",
+"h": "pkg",
+"p": "sqlite",
+"x": "sqlite3",
+"d": "SQLite database"
+},
+{
+"n": "calcurse",
+"c": "OTHER",
+"h": "pkg",
+"p": "calcurse",
+"x": "calcurse",
+"d": "Calendar & to-do"
+},
+{
+"n": "taskwarrior",
+"c": "OTHER",
+"h": "pkg",
+"p": "taskwarrior",
+"x": "task",
+"d": "Powerful to-do manager"
+},
+{
+"n": "bc",
+"c": "OTHER",
+"h": "pkg",
+"p": "bc",
+"x": "bc",
+"d": "Calculator"
+},
+{
+"n": "libqalculate",
+"c": "OTHER",
+"h": "pkg",
+"p": "libqalculate",
+"x": "qalc",
+"d": "Advanced calculator & unit converter"
+},
+{
+"n": "units",
+"c": "OTHER",
+"h": "pkg",
+"p": "units",
+"x": "units",
+"d": "Unit converter"
+},
+{
+"n": "datamash",
+"c": "OTHER",
+"h": "pkg",
+"p": "datamash",
+"x": "datamash",
+"d": "Statistics on text data"
+},
+{
+"n": "translate-shell",
+"c": "OTHER",
+"h": "pkg",
+"p": "translate-shell",
+"x": "trans",
+"d": "Google Translate in the terminal"
+},
+{
+"n": "tealdeer",
+"c": "OTHER",
+"h": "pkg",
+"p": "tealdeer",
+"x": "tldr",
+"d": "Simple examples for any command"
+},
+{
+"n": "man",
+"c": "OTHER",
+"h": "pkg",
+"p": "man",
+"x": "man",
+"d": "Command manuals"
+},
+{
+"n": "pv",
+"c": "OTHER",
+"h": "pkg",
+"p": "pv",
+"x": "pv",
+"d": "Progress bar for pipes"
+},
+{
+"n": "entr",
+"c": "OTHER",
+"h": "pkg",
+"p": "entr",
+"x": "entr",
+"d": "Run a command when files change"
+},
+{
+"n": "parallel",
+"c": "OTHER",
+"h": "pkg",
+"p": "parallel",
+"x": "parallel",
+"d": "Run jobs in parallel"
+},
+{
+"n": "moreutils",
+"c": "OTHER",
+"h": "pkg",
+"p": "moreutils",
+"x": "sponge",
+"d": "Extra unix tools"
+},
+{
+"n": "newsboat",
+"c": "OTHER",
+"h": "pkg",
+"p": "newsboat",
+"x": "newsboat",
+"d": "RSS news reader"
+},
+{
+"n": "neomutt",
+"c": "OTHER",
+"h": "pkg",
+"p": "neomutt",
+"x": "neomutt",
+"d": "Email client"
+},
+{
+"n": "irssi",
+"c": "OTHER",
+"h": "pkg",
+"p": "irssi",
+"x": "irssi",
+"d": "IRC chat"
+},
+{
+"n": "weechat",
+"c": "OTHER",
+"h": "pkg",
+"p": "weechat",
+"x": "weechat",
+"d": "Chat client (IRC, Matrix…)"
+},
+{
+"n": "trash-cli",
+"c": "OTHER",
+"h": "pip",
+"p": "trash-cli",
+"x": "trash-put",
+"d": "Delete to a trash folder (undo-able)"
+},
+{
+"n": "howdoi",
+"c": "OTHER",
+"h": "pip",
+"p": "howdoi",
+"x": "howdoi",
+"d": "Instant coding answers"
+},
+{
+"n": "rich-cli",
+"c": "OTHER",
+"h": "pip",
+"p": "rich-cli",
+"x": "rich",
+"d": "Pretty-print files, markdown, JSON"
+},
+{
+"n": "qrcode",
+"c": "OTHER",
+"h": "pip",
+"p": "qrcode",
+"x": "qr",
+"d": "QR code generator"
+},
+{
+"n": "rmlint",
+"c": "OTHER",
+"h": "pkg",
+"p": "rmlint",
+"x": "rmlint",
+"d": "Find duplicate & junk files"
+},
+{
+"n": "fdupes",
+"c": "OTHER",
+"h": "pkg",
+"p": "fdupes",
+"x": "fdupes",
+"d": "Find duplicate files"
+},
+{
+"n": "jdupes",
+"c": "OTHER",
+"h": "pkg",
+"p": "jdupes",
+"x": "jdupes",
+"d": "Fast duplicate file finder"
+},
+{
+"n": "aspell",
+"c": "OTHER",
+"h": "pkg",
+"p": "aspell",
+"x": "aspell",
+"d": "Spell checker"
+},
+{
+"n": "hunspell",
+"c": "OTHER",
+"h": "pkg",
+"p": "hunspell",
+"x": "hunspell",
+"d": "Spell checker"
+},
+{
+"n": "borgbackup",
+"c": "OTHER",
+"h": "pkg",
+"p": "borgbackup",
+"x": "borg",
+"d": "Deduplicating encrypted backups"
+},
+{
+"n": "lsd",
+"c": "OTHER",
+"h": "pkg",
+"p": "lsd",
+"x": "lsd",
+"d": "ls with icons & colors"
+},
+{
+"n": "sd",
+"c": "OTHER",
+"h": "pkg",
+"p": "sd",
+"x": "sd",
+"d": "Easy find & replace"
+},
+{
+"n": "gron",
+"c": "OTHER",
+"h": "pkg",
+"p": "gron",
+"x": "gron",
+"d": "Make JSON greppable"
+},
+{
+"n": "xmlstarlet",
+"c": "OTHER",
+"h": "pkg",
+"p": "xmlstarlet",
+"x": "xmlstarlet",
+"d": "XML processing"
+},
+{
+"n": "pdfgrep",
+"c": "OTHER",
+"h": "pkg",
+"p": "pdfgrep",
+"x": "pdfgrep",
+"d": "Search text inside PDFs"
+},
+{
+"n": "ugrep",
+"c": "OTHER",
+"h": "pkg",
+"p": "ugrep",
+"x": "ugrep",
+"d": "Ultra fast grep (also in zip / pdf)"
+},
+{
+"n": "silversearcher-ag",
+"c": "OTHER",
+"h": "pkg",
+"p": "silversearcher-ag",
+"x": "ag",
+"d": "Fast code search"
+},
+{
+"n": "jo",
+"c": "OTHER",
+"h": "pkg",
+"p": "jo",
+"x": "jo",
+"d": "Create JSON from the shell"
+},
+{
+"n": "watchexec",
+"c": "OTHER",
+"h": "pkg",
+"p": "watchexec",
+"x": "watchexec",
+"d": "Re-run commands when files change"
+},
+{
+"n": "html2text",
+"c": "OTHER",
+"h": "pip",
+"p": "html2text",
+"x": "html2text",
+"d": "Convert HTML to clean text"
+},
+{
+"n": "frogmouth",
+"c": "OTHER",
+"h": "pip",
+"p": "frogmouth",
+"x": "frogmouth",
+"d": "Markdown browser"
+},
+{
+"n": "jrnl",
+"c": "OTHER",
+"h": "pip",
+"p": "jrnl",
+"x": "jrnl",
+"d": "Journal / diary in the terminal"
+},
+{
+"n": "buku",
+"c": "OTHER",
+"h": "pip",
+"p": "buku",
+"x": "buku",
+"d": "Bookmark manager"
+},
+{
+"n": "htop",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "htop",
+"x": "htop",
+"d": "Process viewer"
+},
+{
+"n": "btop",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "btop",
+"x": "btop",
+"d": "Beautiful resource monitor"
+},
+{
+"n": "bottom",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "bottom",
+"x": "btm",
+"d": "Graphical system monitor"
+},
+{
+"n": "procs",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "procs",
+"x": "procs",
+"d": "Modern ps"
+},
+{
+"n": "glances",
+"c": "TOOLS OTHER",
+"h": "pip",
+"p": "glances",
+"x": "glances",
+"d": "All-in-one system monitor"
+},
+{
+"n": "fastfetch",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "fastfetch",
+"x": "fastfetch",
+"d": "System info banner"
+},
+{
+"n": "neofetch",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "neofetch",
+"x": "neofetch",
+"d": "System info banner"
+},
+{
+"n": "proot-distro",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "proot-distro",
+"x": "proot-distro",
+"d": "Run Ubuntu / Debian / Kali / Arch inside"
+},
+{
+"n": "proot",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "proot",
+"x": "proot",
+"d": "Run Linux programs without root"
+},
+{
+"n": "x11-repo",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "x11-repo",
+"x": "pkg",
+"d": "Enable desktop / GUI packages"
+},
+{
+"n": "root-repo",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "root-repo",
+"x": "pkg",
+"d": "Enable packages for rooted phones"
+},
+{
+"n": "tur-repo",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "tur-repo",
+"x": "pkg",
+"d": "Termux User Repository (extra packages)"
+},
+{
+"n": "termux-services",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "termux-services",
+"x": "sv",
+"d": "Run services in the background"
+},
+{
+"n": "cronie",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "cronie",
+"x": "crond",
+"d": "Schedule commands (cron)"
+},
+{
+"n": "busybox",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "busybox",
+"x": "busybox",
+"d": "300+ classic unix tools in one"
+},
+{
+"n": "lsof",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "lsof",
+"x": "lsof",
+"d": "List open files / ports"
+},
+{
+"n": "psmisc",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "psmisc",
+"x": "pstree",
+"d": "pstree, killall, fuser"
+},
+{
+"n": "zsh",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "zsh",
+"x": "zsh",
+"d": "Z shell"
+},
+{
+"n": "fish",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "fish",
+"x": "fish",
+"d": "Friendly interactive shell"
+},
+{
+"n": "starship",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "starship",
+"x": "starship",
+"d": "Beautiful shell prompt"
+},
+{
+"n": "zoxide",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "zoxide",
+"x": "zoxide",
+"d": "Smarter cd"
+},
+{
+"n": "direnv",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "direnv",
+"x": "direnv",
+"d": "Per-folder environment variables"
+},
+{
+"n": "stow",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "stow",
+"x": "stow",
+"d": "Manage dotfiles"
+},
+{
+"n": "tmux",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "tmux",
+"x": "tmux",
+"d": "Terminal multiplexer"
+},
+{
+"n": "screen",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "screen",
+"x": "screen",
+"d": "Terminal multiplexer"
+},
+{
+"n": "zellij",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "zellij",
+"x": "zellij",
+"d": "Modern terminal workspace"
+},
+{
+"n": "asciinema",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "asciinema",
+"x": "asciinema",
+"d": "Record terminal sessions"
+},
+{
+"n": "figlet",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "figlet",
+"x": "figlet",
+"d": "ASCII banners"
+},
+{
+"n": "toilet",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "toilet",
+"x": "toilet",
+"d": "Colorful ASCII banners"
+},
+{
+"n": "cowsay",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "cowsay",
+"x": "cowsay",
+"d": "Talking cow"
+},
+{
+"n": "fortune",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "fortune",
+"x": "fortune",
+"d": "Random quotes"
+},
+{
+"n": "lolcat",
+"c": "TOOLS OTHER",
+"h": "pip",
+"p": "lolcat",
+"x": "lolcat",
+"d": "Rainbow text"
+},
+{
+"n": "cmatrix",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "cmatrix",
+"x": "cmatrix",
+"d": "Matrix rain"
+},
+{
+"n": "sl",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "sl",
+"x": "sl",
+"d": "Steam locomotive"
+},
+{
+"n": "nyancat",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "nyancat",
+"x": "nyancat",
+"d": "Nyan cat in the terminal"
+},
+{
+"n": "cbonsai",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "cbonsai",
+"x": "cbonsai",
+"d": "Grow a bonsai tree"
+},
+{
+"n": "tty-clock",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "tty-clock",
+"x": "tty-clock",
+"d": "Big terminal clock"
+},
+{
+"n": "cava",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "cava",
+"x": "cava",
+"d": "Audio visualizer"
+},
+{
+"n": "nethack",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "nethack",
+"x": "nethack",
+"d": "Classic dungeon game"
+},
+{
+"n": "moon-buggy",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "moon-buggy",
+"x": "moon-buggy",
+"d": "Drive a moon buggy (game)"
+},
+{
+"n": "ninvaders",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "ninvaders",
+"x": "ninvaders",
+"d": "Space invaders game"
+},
+{
+"n": "stockfish",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "stockfish",
+"x": "stockfish",
+"d": "Strongest chess engine"
+},
+{
+"n": "gnuchess",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "gnuchess",
+"x": "gnuchess",
+"d": "Play chess in the terminal"
+},
+{
+"n": "vitetris",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "vitetris",
+"x": "tetris",
+"d": "Tetris game"
+},
+{
+"n": "nudoku",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "nudoku",
+"x": "nudoku",
+"d": "Sudoku game"
+},
+{
+"n": "boxes",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "boxes",
+"x": "boxes",
+"d": "Draw ASCII boxes around text"
+},
+{
+"n": "jp2a",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "jp2a",
+"x": "jp2a",
+"d": "Pictures → ASCII art"
+},
+{
+"n": "android-tools",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "android-tools",
+"x": "adb",
+"d": "ADB & fastboot (control other phones)"
+},
+{
+"n": "qemu-system-x86-64",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "qemu-system-x86-64-headless",
+"x": "qemu-system-x86_64",
+"d": "Run x86 virtual machines"
+},
+{
+"n": "qemu-utils",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "qemu-utils",
+"x": "qemu-img",
+"d": "Virtual disk tools"
+},
+{
+"n": "mpd",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "mpd",
+"x": "mpd",
+"d": "Music player daemon"
+},
+{
+"n": "ncmpcpp",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "ncmpcpp",
+"x": "ncmpcpp",
+"d": "Music player UI for mpd"
+},
+{
+"n": "pulseaudio",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "pulseaudio",
+"x": "pulseaudio",
+"d": "Sound server"
+},
+{
+"n": "espeak",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "espeak",
+"x": "espeak",
+"d": "Text to speech"
+},
+{
+"n": "sudo",
+"c": "TOOLS OTHER",
+"h": "pkg",
+"p": "sudo",
+"x": "sudo",
+"d": "sudo for rooted phones"
+},
+{
+"n": "python",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "python",
+"x": "python",
+"d": "Python 3"
+},
+{
+"n": "nodejs",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "nodejs",
+"x": "node",
+"d": "Node.js"
+},
+{
+"n": "nodejs-lts",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "nodejs-lts",
+"x": "node",
+"d": "Node.js LTS"
+},
+{
+"n": "php",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "php",
+"x": "php",
+"d": "PHP"
+},
+{
+"n": "ruby",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "ruby",
+"x": "ruby",
+"d": "Ruby"
+},
+{
+"n": "perl",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "perl",
+"x": "perl",
+"d": "Perl"
+},
+{
+"n": "golang",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "golang",
+"x": "go",
+"d": "Go"
+},
+{
+"n": "rust",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "rust",
+"x": "cargo",
+"d": "Rust + cargo"
+},
+{
+"n": "clang",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "clang",
+"x": "clang",
+"d": "C / C++ compiler"
+},
+{
+"n": "make",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "make",
+"x": "make",
+"d": "Build tool"
+},
+{
+"n": "cmake",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "cmake",
+"x": "cmake",
+"d": "Build system"
+},
+{
+"n": "ninja",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "ninja",
+"x": "ninja",
+"d": "Fast build system"
+},
+{
+"n": "openjdk-17",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "openjdk-17",
+"x": "java",
+"d": "Java 17"
+},
+{
+"n": "kotlin",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "kotlin",
+"x": "kotlinc",
+"d": "Kotlin"
+},
+{
+"n": "lua54",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "lua54",
+"x": "lua5.4",
+"d": "Lua 5.4"
+},
+{
+"n": "luajit",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "luajit",
+"x": "luajit",
+"d": "Fast Lua"
+},
+{
+"n": "dart",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "dart",
+"x": "dart",
+"d": "Dart"
+},
+{
+"n": "zig",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "zig",
+"x": "zig",
+"d": "Zig"
+},
+{
+"n": "nim",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "nim",
+"x": "nim",
+"d": "Nim"
+},
+{
+"n": "elixir",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "elixir",
+"x": "iex",
+"d": "Elixir"
+},
+{
+"n": "erlang",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "erlang",
+"x": "erl",
+"d": "Erlang"
+},
+{
+"n": "deno",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "deno",
+"x": "deno",
+"d": "Deno (JS / TS)"
+},
+{
+"n": "crystal",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "crystal",
+"x": "crystal",
+"d": "Crystal"
+},
+{
+"n": "ldc",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "ldc",
+"x": "ldc2",
+"d": "D language"
+},
+{
+"n": "swift",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "swift",
+"x": "swift",
+"d": "Swift"
+},
+{
+"n": "tcc",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "tcc",
+"x": "tcc",
+"d": "Tiny C compiler"
+},
+{
+"n": "nasm",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "nasm",
+"x": "nasm",
+"d": "Assembler"
+},
+{
+"n": "binutils",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "binutils",
+"x": "objdump",
+"d": "objdump, readelf, strings"
+},
+{
+"n": "gdb",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "gdb",
+"x": "gdb",
+"d": "Debugger"
+},
+{
+"n": "lldb",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "lldb",
+"x": "lldb",
+"d": "LLVM debugger"
+},
+{
+"n": "strace",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "strace",
+"x": "strace",
+"d": "Trace system calls"
+},
+{
+"n": "ltrace",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "ltrace",
+"x": "ltrace",
+"d": "Trace library calls"
+},
+{
+"n": "valgrind",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "valgrind",
+"x": "valgrind",
+"d": "Find memory bugs"
+},
+{
+"n": "radare2",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "radare2",
+"x": "r2",
+"d": "Reverse-engineering framework"
+},
+{
+"n": "rizin",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "rizin",
+"x": "rizin",
+"d": "Reverse-engineering framework"
+},
+{
+"n": "aapt",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "aapt",
+"x": "aapt",
+"d": "Android asset packaging (APK info)"
+},
+{
+"n": "apksigner",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "apksigner",
+"x": "apksigner",
+"d": "Sign Android APKs"
+},
+{
+"n": "git",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "git",
+"x": "git",
+"d": "Version control"
+},
+{
+"n": "gh",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "gh",
+"x": "gh",
+"d": "GitHub CLI"
+},
+{
+"n": "git-lfs",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "git-lfs",
+"x": "git-lfs",
+"d": "Large files for git"
+},
+{
+"n": "lazygit",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "lazygit",
+"x": "lazygit",
+"d": "Git UI in the terminal"
+},
+{
+"n": "gitui",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "gitui",
+"x": "gitui",
+"d": "Fast git UI"
+},
+{
+"n": "git-delta",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "git-delta",
+"x": "delta",
+"d": "Beautiful git diffs"
+},
+{
+"n": "tig",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "tig",
+"x": "tig",
+"d": "Git history browser"
+},
+{
+"n": "shellcheck",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "shellcheck",
+"x": "shellcheck",
+"d": "Find bugs in shell scripts"
+},
+{
+"n": "shfmt",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "shfmt",
+"x": "shfmt",
+"d": "Format shell scripts"
+},
+{
+"n": "universal-ctags",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "universal-ctags",
+"x": "ctags",
+"d": "Code index for editors"
+},
+{
+"n": "mariadb",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "mariadb",
+"x": "mariadb",
+"d": "MySQL-compatible database server"
+},
+{
+"n": "postgresql",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "postgresql",
+"x": "psql",
+"d": "PostgreSQL database"
+},
+{
+"n": "redis",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "redis",
+"x": "redis-server",
+"d": "Redis key-value store"
+},
+{
+"n": "hugo",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "hugo",
+"x": "hugo",
+"d": "Static website builder"
+},
+{
+"n": "yarn",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "yarn",
+"x": "yarn",
+"d": "JS package manager"
+},
+{
+"n": "composer",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "composer",
+"x": "composer",
+"d": "PHP package manager"
+},
+{
+"n": "maven",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "maven",
+"x": "mvn",
+"d": "Java build tool"
+},
+{
+"n": "gradle",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "gradle",
+"x": "gradle",
+"d": "Java / Kotlin build tool"
+},
+{
+"n": "ruff",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "ruff",
+"x": "ruff",
+"d": "Extremely fast Python linter"
+},
+{
+"n": "ipython",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "ipython",
+"x": "ipython",
+"d": "Better Python shell"
+},
+{
+"n": "uv",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "uv",
+"x": "uv",
+"d": "Very fast Python package manager"
+},
+{
+"n": "pipx",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "pipx",
+"x": "pipx",
+"d": "Install Python CLI apps"
+},
+{
+"n": "poetry",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "poetry",
+"x": "poetry",
+"d": "Python project & dependencies"
+},
+{
+"n": "virtualenv",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "virtualenv",
+"x": "virtualenv",
+"d": "Python environments"
+},
+{
+"n": "black",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "black",
+"x": "black",
+"d": "Python formatter"
+},
+{
+"n": "isort",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "isort",
+"x": "isort",
+"d": "Sort Python imports"
+},
+{
+"n": "autopep8",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "autopep8",
+"x": "autopep8",
+"d": "Auto-fix Python style"
+},
+{
+"n": "pylint",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "pylint",
+"x": "pylint",
+"d": "Python linter"
+},
+{
+"n": "flake8",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "flake8",
+"x": "flake8",
+"d": "Python style checker"
+},
+{
+"n": "mypy",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "mypy",
+"x": "mypy",
+"d": "Python type checker"
+},
+{
+"n": "bandit",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "bandit",
+"x": "bandit",
+"d": "Find security bugs in Python code"
+},
+{
+"n": "pytest",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "pytest",
+"x": "pytest",
+"d": "Python testing"
+},
+{
+"n": "tox",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "tox",
+"x": "tox",
+"d": "Test in many Python versions"
+},
+{
+"n": "pre-commit",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "pre-commit",
+"x": "pre-commit",
+"d": "Git hooks manager"
+},
+{
+"n": "cookiecutter",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "cookiecutter",
+"x": "cookiecutter",
+"d": "Project templates"
+},
+{
+"n": "twine",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "twine",
+"x": "twine",
+"d": "Publish Python packages"
+},
+{
+"n": "flask",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "flask",
+"x": "flask",
+"d": "Python web framework"
+},
+{
+"n": "django",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "django",
+"x": "django-admin",
+"d": "Python web framework"
+},
+{
+"n": "uvicorn",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "uvicorn",
+"x": "uvicorn",
+"d": "ASGI web server"
+},
+{
+"n": "gunicorn",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "gunicorn",
+"x": "gunicorn",
+"d": "Python web server"
+},
+{
+"n": "litecli",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "litecli",
+"x": "litecli",
+"d": "SQLite client with autocomplete"
+},
+{
+"n": "mycli",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "mycli",
+"x": "mycli",
+"d": "MySQL client with autocomplete"
+},
+{
+"n": "pgcli",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "pgcli",
+"x": "pgcli",
+"d": "PostgreSQL client with autocomplete"
+},
+{
+"n": "sqlite-utils",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "sqlite-utils",
+"x": "sqlite-utils",
+"d": "Manipulate SQLite databases"
+},
+{
+"n": "meson",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "meson",
+"x": "meson",
+"d": "Build system"
+},
+{
+"n": "pip-audit",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "pip-audit",
+"x": "pip-audit",
+"d": "Find vulnerable Python packages"
+},
+{
+"n": "safety",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "safety",
+"x": "safety",
+"d": "Check dependencies for known issues"
+},
+{
+"n": "hatch",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "hatch",
+"x": "hatch",
+"d": "Python project manager"
+},
+{
+"n": "pdm",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "pdm",
+"x": "pdm",
+"d": "Python package manager"
+},
+{
+"n": "invoke",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "invoke",
+"x": "inv",
+"d": "Task runner"
+},
+{
+"n": "fabric",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "fabric",
+"x": "fab",
+"d": "Run commands over SSH"
+},
+{
+"n": "ansible",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "ansible-core",
+"x": "ansible",
+"d": "Automate servers"
+},
+{
+"n": "yamllint",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "yamllint",
+"x": "yamllint",
+"d": "YAML linter"
+},
+{
+"n": "sqlfluff",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "sqlfluff",
+"x": "sqlfluff",
+"d": "SQL linter & formatter"
+},
+{
+"n": "mkdocs",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "mkdocs",
+"x": "mkdocs",
+"d": "Documentation websites"
+},
+{
+"n": "sphinx",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "sphinx",
+"x": "sphinx-build",
+"d": "Documentation generator"
+},
+{
+"n": "cython",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "cython",
+"x": "cython",
+"d": "Compile Python to C"
+},
+{
+"n": "codespell",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "codespell",
+"x": "codespell",
+"d": "Find typos in code"
+},
+{
+"n": "vulture",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "vulture",
+"x": "vulture",
+"d": "Find dead Python code"
+},
+{
+"n": "radon",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "radon",
+"x": "radon",
+"d": "Code complexity metrics"
+},
+{
+"n": "pyupgrade",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "pyupgrade",
+"x": "pyupgrade",
+"d": "Upgrade Python syntax"
+},
+{
+"n": "awscli",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "awscli",
+"x": "aws",
+"d": "Amazon Web Services CLI"
+},
+{
+"n": "s3cmd",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "s3cmd",
+"x": "s3cmd",
+"d": "S3 storage client"
+},
+{
+"n": "jc",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "jc",
+"x": "jc",
+"d": "Turn command output into JSON"
+},
+{
+"n": "xonsh",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "xonsh",
+"x": "xonsh",
+"d": "Python-powered shell"
+},
+{
+"n": "bpython",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "bpython",
+"x": "bpython",
+"d": "Fancy Python REPL"
+},
+{
+"n": "ptpython",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "ptpython",
+"x": "ptpython",
+"d": "Better Python REPL"
+},
+{
+"n": "pudb",
+"c": "PROGRAMMING",
+"h": "pip",
+"p": "pudb",
+"x": "pudb",
+"d": "Visual Python debugger"
+},
+{
+"n": "openjdk-21",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "openjdk-21",
+"x": "java",
+"d": "Java 21"
+},
+{
+"n": "guile",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "guile",
+"x": "guile",
+"d": "Scheme (Guile)"
+},
+{
+"n": "tcl",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "tcl",
+"x": "tclsh",
+"d": "Tcl language"
+},
+{
+"n": "gawk",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "gawk",
+"x": "gawk",
+"d": "GNU awk"
+},
+{
+"n": "bison",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "bison",
+"x": "bison",
+"d": "Parser generator"
+},
+{
+"n": "flex",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "flex",
+"x": "flex",
+"d": "Lexer generator"
+},
+{
+"n": "autoconf",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "autoconf",
+"x": "autoconf",
+"d": "Configure scripts"
+},
+{
+"n": "automake",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "automake",
+"x": "automake",
+"d": "Makefile generator"
+},
+{
+"n": "libtool",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "libtool",
+"x": "libtoolize",
+"d": "Library build helper"
+},
+{
+"n": "pkg-config",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "pkg-config",
+"x": "pkg-config",
+"d": "Library compile flags"
+},
+{
+"n": "ccache",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "ccache",
+"x": "ccache",
+"d": "Faster rebuilds"
+},
+{
+"n": "patchelf",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "patchelf",
+"x": "patchelf",
+"d": "Edit ELF binaries"
+},
+{
+"n": "doxygen",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "doxygen",
+"x": "doxygen",
+"d": "Code documentation"
+},
+{
+"n": "graphviz",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "graphviz",
+"x": "dot",
+"d": "Draw graphs & diagrams"
+},
+{
+"n": "gnuplot",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "gnuplot",
+"x": "gnuplot",
+"d": "Plot data & charts"
+},
+{
+"n": "rust-analyzer",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "rust-analyzer",
+"x": "rust-analyzer",
+"d": "Rust language server"
+},
+{
+"n": "lua-language-server",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "lua-language-server",
+"x": "lua-language-server",
+"d": "Lua language server"
+},
+{
+"n": "hyperfine",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "hyperfine",
+"x": "hyperfine",
+"d": "Benchmark commands"
+},
+{
+"n": "tokei",
+"c": "PROGRAMMING",
+"h": "pkg",
+"p": "tokei",
+"x": "tokei",
+"d": "Count lines of code"
+}
+]
