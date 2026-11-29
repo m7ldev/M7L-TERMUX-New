@@ -1,0 +1,51 @@
+#!/data/data/com.termux/files/usr/bin/bash
+C="\e[36m"; G="\e[32m"; Y="\e[33m"; R="\e[31m"; B="\e[1m"; N="\e[0m"
+NOTES=~/notes.txt
+pause(){ echo ""; read -p "Press Enter to return..." _; }
+
+if [ ! -s ~/.myname ]; then
+  read -p "Your name: " nm; echo "${nm:-User}" > ~/.myname
+fi
+NAME="$(cat ~/.myname)"
+
+while true; do
+  clear
+  if command -v figlet >/dev/null; then figlet -f small "$NAME" | sed "s/^/  /"
+  else echo -e "\n  ${B}${C}== $NAME ==${N}\n"; fi
+  echo -e "  ${C}$(date '+%A %d-%m-%Y  %H:%M')${N}"
+  echo -e "  ${Y}──────────────────────────────${N}"
+  echo -e "  ${G}1${N}) Update system"
+  echo -e "  ${G}2${N}) Install dev tools (python, git, node, nano, figlet)"
+  echo -e "  ${G}3${N}) Device info"
+  echo -e "  ${G}4${N}) Browse files"
+  echo -e "  ${G}5${N}) Python shell"
+  echo -e "  ${G}6${N}) Download file from URL"
+  echo -e "  ${G}7${N}) Quick notes"
+  echo -e "  ${G}8${N}) Allow phone storage access"
+  echo -e "  ${G}9${N}) Open normal shell  (type 'menu' to return)"
+  echo -e "  ${R}0${N}) Exit"
+  echo -e "  ${Y}──────────────────────────────${N}"
+  read -p "  Choose: " c
+  case $c in
+    1) pkg update -y && pkg upgrade -y; pause ;;
+    2) pkg install -y python git nodejs nano figlet; pause ;;
+    3) echo -e "${B}System:${N} $(uname -srm)"
+       echo -e "${B}Android:${N} $(getprop ro.build.version.release)"
+       echo -e "${B}Device:${N} $(getprop ro.product.model)"
+       echo -e "${B}Storage:${N}"; df -h "$HOME" | tail -1
+       pause ;;
+    4) read -p "Folder (Enter = home): " d; ls -la --color=auto "${d:-$HOME}"; pause ;;
+    5) command -v python >/dev/null || pkg install -y python; python ;;
+    6) read -p "URL: " u; mkdir -p ~/downloads
+       [ -n "$u" ] && (cd ~/downloads && curl -LO "$u") && echo "Saved to ~/downloads"; pause ;;
+    7) echo -e "${B}a${N}) Add   ${B}s${N}) Show   ${B}d${N}) Delete all"; read -p "> " n
+       case $n in
+         a) read -p "Note: " t; echo "[$(date '+%d-%m %H:%M')] $t" >> $NOTES; echo "Saved." ;;
+         s) cat $NOTES 2>/dev/null || echo "No notes yet." ;;
+         d) rm -f $NOTES; echo "Deleted." ;;
+       esac; pause ;;
+    8) termux-setup-storage; pause ;;
+    9) break ;;
+    0) exit ;;
+  esac
+done
