@@ -1,0 +1,57 @@
+# >>> myterm >>>
+# (managed by M7L Termux - this block is updated automatically, put your own lines outside it)
+export PATH="$HOME/bin:$PATH"
+# M7L Privacy: when Tor is ON, route this page through it
+if [ -f "$HOME/.m7l/tor_env" ]; then
+  if (exec 3<>/dev/tcp/127.0.0.1/8118) 2>/dev/null; then . "$HOME/.m7l/tor_env"; else rm -f "$HOME/.m7l/tor_env"; fi
+fi
+# M7L: Arabic text from Python scripts shows joined and in the right order (export M7L_ARABIC=0 to disable)
+for d in "$PREFIX"/lib/python3*/site-packages; do
+  [ -d "$d" ] && [ -f "$HOME/.m7l/m7l_arabic.py" ] && { cmp -s "$HOME/.m7l/m7l_arabic.py" "$d/m7l_arabic.py" || cp "$HOME/.m7l/m7l_arabic.py" "$d/"; [ -f "$d/m7l_arabic.pth" ] || echo "import m7l_arabic" > "$d/m7l_arabic.pth"; }
+done 2>/dev/null
+tor-off() { unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY ALL_PROXY all_proxy M7L_TOR; echo "Tor disabled for this page"; }
+if [ "$(id -u)" = "0" ]; then
+  PS1='\[\e[1;41;97m\] # ROOT \[\e[0m\] \[\e[33m\]\w\[\e[0m\]\n\[\e[1;31m\]#\[\e[0m\] '
+else
+  PS1='\[\e[1;31m\]M7L\[\e[0m\]$([ -n "$M7L_TOR" ] && echo " \[\e[1;35m\]🧅tor\[\e[0m\]") \[\e[33m\]\w\[\e[0m\]\n\[\e[32m\]❯\[\e[0m\] '
+fi
+# M7L: "pkg install X" shows a live progress bar (export M7L_PLAIN=1 for the normal output)
+export M7L_GUI=1   # install progress is shown as the app card on top of the terminal
+[ -f "$HOME/.m7l/m7l_install.sh" ] && . "$HOME/.m7l/m7l_install.sh"
+pkg() {
+  if [ -z "$M7L_PLAIN" ] && type m7l_many >/dev/null 2>&1; then
+    case "$1" in install|i|add) shift; m7l_many "$@"; return $?;; esac
+  fi
+  command pkg "$@"
+}
+alias ll='ls -la --color=auto'
+alias cls='clear'
+alias m7l='m7l_welcome'
+# type "menu" to open the old text menu
+
+m7l_welcome() {
+  clear
+  local R='\e[1;31m' C='\e[36m' Y='\e[33m' G='\e[32m' D='\e[90m' N='\e[0m'
+  echo -e "${R}  __  __ ______ _       ${N}"
+  echo -e "${R} |  \\/  |____  | |      ${N}  ${C}T E R M U X${N}"
+  echo -e "${R} | \\  / |   / /| |      ${N}"
+  echo -e "${R} | |\\/| |  / / | |      ${N}  ${Y}M7L TEAM${N}"
+  echo -e "${R} | |  | | / /  | |____  ${N}"
+  echo -e "${R} |_|  |_|/_/   |______| ${N}"
+  echo
+  local mode="${G}Normal${N}"; [ "$(id -u)" = "0" ] && mode="${R}# ROOT${N}"
+  [ -n "$M7L_TOR" ] && mode="$mode   \e[1;35m🧅 Tor ON${N} (IP hidden)"
+  echo -e "  ${D}Device ${N} $(getprop ro.product.model 2>/dev/null)   ${D}Android ${N}$(getprop ro.build.version.release 2>/dev/null)"
+  echo -e "  ${D}Mode   ${N} ${mode}   ${D}Date ${N}$(date '+%d-%m-%Y %H:%M')"
+  echo
+  echo -e "  ${C}+${N} new page   ${C}📁${N} open folder   ${C}⟳${N} restart / clear   ${C}#${N} root mode"
+  echo -e "  ${D}Tools: open the M7L home screen   •   type ${N}menu${D} for the text menu${N}"
+  echo
+}
+
+# first interactive shell of each page: hide the setup log and show the welcome screen
+if [[ $- == *i* ]] && [ -z "$M7L_TOOL" ] && [ -z "$M7L_WELCOMED" ]; then
+  export M7L_WELCOMED=1
+  m7l_welcome
+fi
+# <<< myterm <<<
